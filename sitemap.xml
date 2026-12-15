@@ -1,27 +1,14 @@
-This XML file does not appear to have any style information associated with it. The document tree is shown below.
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
-<loc>https://mh-cr.github.io/legal-consult-uae/</loc>
-<lastmod>2025-08-05</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://mh-cr.github.io/legal-consult-uae/#services</loc>
-<lastmod>2025-08-05</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://mh-cr.github.io/legal-consult-uae/#faq</loc>
-<lastmod>2025-08-05</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://mh-cr.github.io/legal-consult-uae/#contact</loc>
-<lastmod>2025-08-05</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
+<url><loc>https://mh-cr.github.io/legal-consult-uae/</loc><lastmod>2026-12-15</lastmod><priority>1.0</priority></url>
+<url><loc>https://mh-cr.github.io/legal-consult-uae/en/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://mh-cr.github.io/legal-consult-uae/articles/custody-after-remarriage.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+<url><loc>https://mh-cr.github.io/legal-consult-uae/articles/end-of-service-gratuity.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+<url><loc>https://mh-cr.github.io/legal-consult-uae/articles/whatsapp-insult-cybercrime.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+<url><loc>https://mh-cr.github.io/legal-consult-uae/articles/photographing-strangers-privacy.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+<url><loc>https://mh-cr.github.io/legal-consult-uae/articles/article-welcome.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
+<url><loc>https://mh-cr.github.io/legal-consult-uae/articles/dubai-eviction-notice.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+<url><loc>https://mh-cr.github.io/legal-consult-uae/articles/bounced-cheque-enforcement.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+<url><loc>https://mh-cr.github.io/legal-consult-uae/articles/penalty-clause-article-390.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+<url><loc>https://mh-cr.github.io/legal-consult-uae/articles/strong-legal-memorandum.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 </urlset>
