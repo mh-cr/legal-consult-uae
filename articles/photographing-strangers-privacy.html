@@ -22,6 +22,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-CCBG12GQNY');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href*="wa.me/"]');
+    if(a) gtag('event', 'whatsapp_click', {contact_method: 'link', page_path: location.pathname, link_text: (a.textContent || '').trim().slice(0, 60)});
+  });
+  document.addEventListener('submit', function(e){
+    if(e.target && (e.target.id === 'consult' || e.target.id === 'consult-form'))
+      gtag('event', 'whatsapp_click', {contact_method: 'consultation_form', page_path: location.pathname});
+  });
 </script>
 </head>
 <body>
